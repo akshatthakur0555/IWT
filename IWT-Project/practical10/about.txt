@@ -1,0 +1,4 @@
+Improve the college/student webpage by implementing semantic 
+HTMLelements, meaningful labels, alternative text for images, accessible 
+formcontrols, keyboardfriendly navigation, and appropriate accessibility 
+features to make the webpage usableby a wider range of users. 

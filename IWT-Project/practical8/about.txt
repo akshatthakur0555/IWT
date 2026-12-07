@@ -1,0 +1,3 @@
+Prepare an online college course webpage using suitable meta tags, 
+favicon, pagetitle, semantic elements, headings, and basic SEO 
+practices. 

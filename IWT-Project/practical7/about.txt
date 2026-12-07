@@ -1,0 +1,3 @@
+Enhance the student registration form by implementing HTML5 
+validationusingrequired, pattern, min, max, minlength, maxlength, email, 
+and other appropriateattributes. 
